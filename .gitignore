@@ -1,12 +1,45 @@
+# Environment / secrets
 .env.local
 .env
 *.env
+
+# Python
 .venv/
 __pycache__/
 *.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Data
 *.db
 *.sqlite
-.env.local
-.env
+
+# Logs
 *.log
+logs/
+
+# Node
 node_modules/
+
+# APKs (built binaries, not source)
+*.apk
+
+# OpenClaw runtime state
+.openclaw/
+
+# Memory / runtime data
+memory/
+
+# PID files
+*.pid
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp

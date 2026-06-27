@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # EVEZ-OS — Stop all services
-LOGS="/home/openclaw/.openclaw/workspace/logs"
+LOGS="${EVEZ_WORKSPACE:-/home/openclaw/.openclaw/workspace}/logs"
 
-for svc in omega vcl clawbreak mesh; do
+for svc in omega vcl clawbreak mesh sentinel promptforge meshnet store; do
   PIDFILE="$LOGS/${svc}.pid"
   if [ -f "$PIDFILE" ]; then
     PID=$(cat "$PIDFILE")
